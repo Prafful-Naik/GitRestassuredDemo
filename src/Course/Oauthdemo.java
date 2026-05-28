@@ -19,6 +19,9 @@ public class Oauthdemo {
          .when().post("/oauthapi/oauth2/resourceOwner/token").asString();
 		 
 		 System.out.println(response);
+		 System.out.println(response);
+		 System.out.println(response);
+		 
 		 
 		 JsonPath js = Reusablemethods.jsonParser(response);
 		 String access_token=js.getString("access_token");
